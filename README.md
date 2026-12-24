@@ -12,4 +12,7 @@ Standalone static landing page. Open index.html locally or serve this directory 
 The mascot and editor screenshot automatically replace placeholders when supplied at the exact paths. Other assets are reserved for later integration. Use lowercase descriptive filenames and keep originals separate if needed. Do not use third-party artwork without permission.
 
 ## Release checklist
-Replace coming-soon text with verified Chrome Web Store and purchase destinations only after approval. Add actual privacy/support links and required upstream attribution/license notices before public deployment. Confirm final claims and screenshots against the release build. Pricing is USD $5.99 once; no live checkout is wired. This directory does not modify extension code. No deployment authorized.
+Replace coming-soon text with verified Chrome Web Store and purchase destinations only after approval. Add actual privacy/support links and required upstream attribution/license notices before public deployment. Confirm final claims and screenshots against the release build. Pricing is USD $5.99 once; no live checkout is wired. This directory does not modify extension code. Landing-page deployment requested; extension publication and live checkout remain separate.
+
+## Cloudflare Pages
+Connect this repository through the Cloudflare dashboard using Git integration. Project name: paintx-website (subject to availability). Production branch: main. Framework preset: None. Build command: exit 0. Build output directory: . (repository root). Root directory: leave blank. No environment variables required. Deploy and verify the assigned pages.dev URL, mobile layout and asset loading. Subsequent main commits automatically deploy. Do not activate checkout until approved.
